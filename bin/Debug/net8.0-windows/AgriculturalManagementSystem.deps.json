@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "AgriculturalManagementSystem/1.0.0": {
+        "runtime": {
+          "AgriculturalManagementSystem.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AgriculturalManagementSystem/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

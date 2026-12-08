@@ -1,0 +1,356 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AgriculturalManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\agriculturalmanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:agriculturalmanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|D:\\AgriculturalManagementSystem\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\forms\\farmerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:forms\\farmerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|D:\\AgriculturalManagementSystem\\forms\\farmerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:forms\\farmerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|D:\\AgriculturalManagementSystem\\forms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:forms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\forms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:forms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\history\\historyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:history\\historyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\history\\historyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:history\\historyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\history\\historyentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:history\\historyentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\forms\\admindashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:forms\\admindashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\crops\\cropservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:crops\\cropservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\crops\\cropui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:crops\\cropui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\utilities\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:utilities\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\crops\\croprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:crops\\croprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\crops\\crop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:crops\\crop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\users\\farmerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:users\\farmerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\users\\adminui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:users\\adminui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\users\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:users\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|d:\\agriculturalmanagementsystem\\history\\historyui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9846C874-82E9-BD15-5511-4891A9183DD4}|AgriculturalManagementSystem.csproj|solutionrelative:history\\historyui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FarmerDashboard.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\forms\\FarmerDashboard.cs",
+              "RelativeDocumentMoniker": "forms\\FarmerDashboard.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\forms\\FarmerDashboard.cs",
+              "RelativeToolTip": "forms\\FarmerDashboard.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAUwIoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:15:19.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "forms\\LoginForm.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\forms\\LoginForm.cs [Design]",
+              "RelativeToolTip": "forms\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T12:39:25.313Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "forms\\LoginForm.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\forms\\LoginForm.cs",
+              "RelativeToolTip": "forms\\LoginForm.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAewDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T12:49:36.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AgriculturalManagementSystem.csproj",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\AgriculturalManagementSystem.csproj",
+              "RelativeDocumentMoniker": "AgriculturalManagementSystem.csproj",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\AgriculturalManagementSystem.csproj",
+              "RelativeToolTip": "AgriculturalManagementSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-01T17:16:48.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FarmerDashboard.cs [Design]",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\forms\\FarmerDashboard.cs",
+              "RelativeDocumentMoniker": "forms\\FarmerDashboard.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\forms\\FarmerDashboard.cs [Design]",
+              "RelativeToolTip": "forms\\FarmerDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T19:10:20.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminDashboard.cs [Design]",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\forms\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "forms\\AdminDashboard.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\forms\\AdminDashboard.cs [Design]",
+              "RelativeToolTip": "forms\\AdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:41:58.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\forms\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "forms\\AdminDashboard.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\forms\\AdminDashboard.cs",
+              "RelativeToolTip": "forms\\AdminDashboard.cs",
+              "ViewState": "AgIAAPQAAAAAAAAAAADgv/wAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:47:41.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HistoryService.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\History\\HistoryService.cs",
+              "RelativeDocumentMoniker": "History\\HistoryService.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\History\\HistoryService.cs",
+              "RelativeToolTip": "History\\HistoryService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T17:15:03.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HistoryRepository.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\History\\HistoryRepository.cs",
+              "RelativeDocumentMoniker": "History\\HistoryRepository.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\History\\HistoryRepository.cs",
+              "RelativeToolTip": "History\\HistoryRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T17:14:39.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HistoryEntry.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\History\\HistoryEntry.cs",
+              "RelativeDocumentMoniker": "History\\HistoryEntry.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\History\\HistoryEntry.cs",
+              "RelativeToolTip": "History\\HistoryEntry.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T17:14:20.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminDashboard.Designer.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\forms\\AdminDashboard.Designer.cs",
+              "RelativeDocumentMoniker": "forms\\AdminDashboard.Designer.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\forms\\AdminDashboard.Designer.cs",
+              "RelativeToolTip": "forms\\AdminDashboard.Designer.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAUwL8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:47:04.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CropService.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\Crops\\CropService.cs",
+              "RelativeDocumentMoniker": "Crops\\CropService.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\Crops\\CropService.cs",
+              "RelativeToolTip": "Crops\\CropService.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAAFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T17:12:47.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T17:16:21.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\Utilities\\Logger.cs",
+              "RelativeDocumentMoniker": "Utilities\\Logger.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\Utilities\\Logger.cs",
+              "RelativeToolTip": "Utilities\\Logger.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:38:00.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CropUI.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\Crops\\CropUI.cs",
+              "RelativeDocumentMoniker": "Crops\\CropUI.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\Crops\\CropUI.cs",
+              "RelativeToolTip": "Crops\\CropUI.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T17:13:04.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CropRepository.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\Crops\\CropRepository.cs",
+              "RelativeDocumentMoniker": "Crops\\CropRepository.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\Crops\\CropRepository.cs",
+              "RelativeToolTip": "Crops\\CropRepository.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAADgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T17:12:39.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Crop.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\Crops\\Crop.cs",
+              "RelativeDocumentMoniker": "Crops\\Crop.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\Crops\\Crop.cs",
+              "RelativeToolTip": "Crops\\Crop.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T17:11:47.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FarmerUI.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\Users\\FarmerUI.cs",
+              "RelativeDocumentMoniker": "Users\\FarmerUI.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\Users\\FarmerUI.cs",
+              "RelativeToolTip": "Users\\FarmerUI.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T17:15:50.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminUI.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\Users\\AdminUI.cs",
+              "RelativeDocumentMoniker": "Users\\AdminUI.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\Users\\AdminUI.cs",
+              "RelativeToolTip": "Users\\AdminUI.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T17:15:37.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\Users\\LoginService.cs",
+              "RelativeDocumentMoniker": "Users\\LoginService.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\Users\\LoginService.cs",
+              "RelativeToolTip": "Users\\LoginService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T17:16:10.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HistoryUI.cs",
+              "DocumentMoniker": "D:\\AgriculturalManagementSystem\\History\\HistoryUI.cs",
+              "RelativeDocumentMoniker": "History\\HistoryUI.cs",
+              "ToolTip": "D:\\AgriculturalManagementSystem\\History\\HistoryUI.cs",
+              "RelativeToolTip": "History\\HistoryUI.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T17:15:19.962Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

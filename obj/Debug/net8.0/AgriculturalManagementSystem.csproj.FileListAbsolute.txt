@@ -1,0 +1,30 @@
+D:\New folder\AgriculturalManagementSystem\AgriculturalManagementSystem_EntityFolders\bin\Debug\net8.0\AgriculturalManagementSystem.exe
+D:\New folder\AgriculturalManagementSystem\AgriculturalManagementSystem_EntityFolders\bin\Debug\net8.0\AgriculturalManagementSystem.deps.json
+D:\New folder\AgriculturalManagementSystem\AgriculturalManagementSystem_EntityFolders\bin\Debug\net8.0\AgriculturalManagementSystem.runtimeconfig.json
+D:\New folder\AgriculturalManagementSystem\AgriculturalManagementSystem_EntityFolders\bin\Debug\net8.0\AgriculturalManagementSystem.dll
+D:\New folder\AgriculturalManagementSystem\AgriculturalManagementSystem_EntityFolders\bin\Debug\net8.0\AgriculturalManagementSystem.pdb
+D:\New folder\AgriculturalManagementSystem\AgriculturalManagementSystem_EntityFolders\obj\Debug\net8.0\AgriculturalManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder\AgriculturalManagementSystem\AgriculturalManagementSystem_EntityFolders\obj\Debug\net8.0\AgriculturalManagementSystem.AssemblyInfoInputs.cache
+D:\New folder\AgriculturalManagementSystem\AgriculturalManagementSystem_EntityFolders\obj\Debug\net8.0\AgriculturalManagementSystem.AssemblyInfo.cs
+D:\New folder\AgriculturalManagementSystem\AgriculturalManagementSystem_EntityFolders\obj\Debug\net8.0\AgriculturalManagementSystem.csproj.CoreCompileInputs.cache
+D:\New folder\AgriculturalManagementSystem\AgriculturalManagementSystem_EntityFolders\obj\Debug\net8.0\AgriculturalManagementSystem.dll
+D:\New folder\AgriculturalManagementSystem\AgriculturalManagementSystem_EntityFolders\obj\Debug\net8.0\refint\AgriculturalManagementSystem.dll
+D:\New folder\AgriculturalManagementSystem\AgriculturalManagementSystem_EntityFolders\obj\Debug\net8.0\AgriculturalManagementSystem.pdb
+D:\New folder\AgriculturalManagementSystem\AgriculturalManagementSystem_EntityFolders\obj\Debug\net8.0\AgriculturalManagementSystem.genruntimeconfig.cache
+D:\New folder\AgriculturalManagementSystem\AgriculturalManagementSystem_EntityFolders\obj\Debug\net8.0\ref\AgriculturalManagementSystem.dll
+D:\New folder\AgriculturalManagementSystem\AgriculturalManagementSystem_EntityFolders\obj\Debug\net8.0\Agricult.C73788C6.Up2Date
+D:\AgriculturalManagementSystem\bin\Debug\net8.0\AgriculturalManagementSystem.exe
+D:\AgriculturalManagementSystem\bin\Debug\net8.0\AgriculturalManagementSystem.deps.json
+D:\AgriculturalManagementSystem\bin\Debug\net8.0\AgriculturalManagementSystem.runtimeconfig.json
+D:\AgriculturalManagementSystem\bin\Debug\net8.0\AgriculturalManagementSystem.dll
+D:\AgriculturalManagementSystem\bin\Debug\net8.0\AgriculturalManagementSystem.pdb
+D:\AgriculturalManagementSystem\obj\Debug\net8.0\AgriculturalManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\AgriculturalManagementSystem\obj\Debug\net8.0\AgriculturalManagementSystem.AssemblyInfoInputs.cache
+D:\AgriculturalManagementSystem\obj\Debug\net8.0\AgriculturalManagementSystem.AssemblyInfo.cs
+D:\AgriculturalManagementSystem\obj\Debug\net8.0\AgriculturalManagementSystem.csproj.CoreCompileInputs.cache
+D:\AgriculturalManagementSystem\obj\Debug\net8.0\AgriculturalManagementSystem.dll
+D:\AgriculturalManagementSystem\obj\Debug\net8.0\refint\AgriculturalManagementSystem.dll
+D:\AgriculturalManagementSystem\obj\Debug\net8.0\AgriculturalManagementSystem.pdb
+D:\AgriculturalManagementSystem\obj\Debug\net8.0\AgriculturalManagementSystem.genruntimeconfig.cache
+D:\AgriculturalManagementSystem\obj\Debug\net8.0\ref\AgriculturalManagementSystem.dll
+D:\AgriculturalManagementSystem\obj\Debug\net8.0\Agricult.C73788C6.Up2Date
